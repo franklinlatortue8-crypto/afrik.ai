@@ -1,0 +1,322 @@
+[
+{
+    "model": "api.country",
+    "pk": 1,
+    "fields": {
+        "name": "Nigeria",
+        "code": "NGA",
+        "latitude": 9.082,
+        "longitude": 8.6753,
+        "population": 218500000,
+        "capital": "Abuja"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 2,
+    "fields": {
+        "name": "Kenya",
+        "code": "KEN",
+        "latitude": -1.2921,
+        "longitude": 36.8219,
+        "population": 54000000,
+        "capital": "Nairobi"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 3,
+    "fields": {
+        "name": "South Africa",
+        "code": "ZAF",
+        "latitude": -30.5595,
+        "longitude": 22.9375,
+        "population": 60000000,
+        "capital": "Cape Town"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 4,
+    "fields": {
+        "name": "Egypt",
+        "code": "EGY",
+        "latitude": 26.0975,
+        "longitude": 31.4767,
+        "population": 104000000,
+        "capital": "Cairo"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 5,
+    "fields": {
+        "name": "Ghana",
+        "code": "GHA",
+        "latitude": 7.9465,
+        "longitude": -1.0232,
+        "population": 33000000,
+        "capital": "Accra"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 6,
+    "fields": {
+        "name": "Morocco",
+        "code": "MAR",
+        "latitude": 31.7917,
+        "longitude": -7.0926,
+        "population": 37000000,
+        "capital": "Rabat"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 7,
+    "fields": {
+        "name": "Ethiopia",
+        "code": "ETH",
+        "latitude": 9.1450,
+        "longitude": 40.4897,
+        "population": 120000000,
+        "capital": "Addis Ababa"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 8,
+    "fields": {
+        "name": "Tanzania",
+        "code": "TZA",
+        "latitude": -6.3690,
+        "longitude": 34.8888,
+        "population": 62000000,
+        "capital": "Dodoma"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 9,
+    "fields": {
+        "name": "Algeria",
+        "code": "DZA",
+        "latitude": 28.0339,
+        "longitude": 1.6596,
+        "population": 45000000,
+        "capital": "Algiers"
+    }
+},
+{
+    "model": "api.country",
+    "pk": 10,
+    "fields": {
+        "name": "Uganda",
+        "code": "UGA",
+        "latitude": 1.3733,
+        "longitude": 32.2903,
+        "population": 47000000,
+        "capital": "Kampala"
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 1,
+    "fields": {
+        "name": "Inondations",
+        "category": "NATURAL",
+        "description": "Risques d'inondations saisonnières",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 2,
+    "fields": {
+        "name": "Sécheresse",
+        "category": "NATURAL",
+        "description": "Périodes de sécheresse prolongée",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 3,
+    "fields": {
+        "name": "Épidémies",
+        "category": "HEALTH",
+        "description": "Risques sanitaires et épidémiques",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 4,
+    "fields": {
+        "name": "Malnutrition",
+        "category": "HEALTH",
+        "description": "Problèmes de malnutrition",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 5,
+    "fields": {
+        "name": "Conflits armés",
+        "category": "SECURITY",
+        "description": "Risques de conflits et violence",
+        "severity_level": 5
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 6,
+    "fields": {
+        "name": "Terrorisme",
+        "category": "SECURITY",
+        "description": "Menaces terroristes",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 7,
+    "fields": {
+        "name": "Criminalité",
+        "category": "SECURITY",
+        "description": "Taux de criminalité élevé",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 8,
+    "fields": {
+        "name": "Inflation",
+        "category": "ECONOMIC",
+        "description": "Forte inflation monétaire",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 9,
+    "fields": {
+        "name": "Chômage",
+        "category": "ECONOMIC",
+        "description": "Taux de chômage élevé",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 10,
+    "fields": {
+        "name": "Corruption",
+        "category": "POLITICAL",
+        "description": "Niveaux élevés de corruption",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 11,
+    "fields": {
+        "name": "Instabilité politique",
+        "category": "POLITICAL",
+        "description": "Instabilité gouvernementale",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 12,
+    "fields": {
+        "name": "Déforestation",
+        "category": "ENVIRONMENTAL",
+        "description": "Perte de couverture forestière",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 13,
+    "fields": {
+        "name": "Pollution de l'eau",
+        "category": "ENVIRONMENTAL",
+        "description": "Contamination des sources d'eau",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 14,
+    "fields": {
+        "name": "Érosion des sols",
+        "category": "ENVIRONMENTAL",
+        "description": "Dégradation des terres agricoles",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 15,
+    "fields": {
+        "name": "Accès à l'éducation",
+        "category": "HEALTH",
+        "description": "Difficultés d'accès à l'éducation",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 16,
+    "fields": {
+        "name": "Séismes",
+        "category": "NATURAL",
+        "description": "Risques sismiques",
+        "severity_level": 2
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 17,
+    "fields": {
+        "name": "Cyclones",
+        "category": "NATURAL",
+        "description": "Risques de tempêtes tropicales",
+        "severity_level": 3
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 18,
+    "fields": {
+        "name": "Exode rural",
+        "category": "ECONOMIC",
+        "description": "Migration vers les zones urbaines",
+        "severity_level": 2
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 19,
+    "fields": {
+        "name": "Accès à l'eau potable",
+        "category": "HEALTH",
+        "description": "Manque d'accès à l'eau potable",
+        "severity_level": 4
+    }
+},
+{
+    "model": "api.risk",
+    "pk": 20,
+    "fields": {
+        "name": "Changement climatique",
+        "category": "ENVIRONMENTAL",
+        "description": "Impacts du réchauffement climatique",
+        "severity_level": 5
+    }
+}
+]
